@@ -1,0 +1,11 @@
+# Build artifacts (QNX qcc and host gcc)
+pulseguard
+*.o
+*.d
+
+# Host smoke-test binary
+tests/host_smoke
+
+# Editor / OS noise
+*~
+.DS_Store
