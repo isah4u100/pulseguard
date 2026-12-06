@@ -9,7 +9,7 @@
 
 #ifdef __QNX__
 
-#include <inttypes.h>           /* ClockCycles() */
+#include <sys/neutrino.h>       /* ClockCycles() — header-only intrinsic */
 #include <sys/syspage.h>        /* SYSPAGE_ENTRY(qtime)->cycles_per_sec */
 
 uint64_t pg_now_cycles(void)
